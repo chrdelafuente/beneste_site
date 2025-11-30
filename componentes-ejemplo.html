@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componentes Reutilizables - Benester</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS - REUTILIZABLE -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="container py-5">
+        <h1 class="text-center mb-5">Guía de Componentes Reutilizables</h1>
+
+        <!-- Sección: Badges y Títulos -->
+        <section class="mb-5">
+            <h2 class="mb-4">1. Badges y Títulos de Sección</h2>
+            <div class="text-center">
+                <span class="section-badge">Etiqueta de Sección</span>
+                <h2 class="section-title">Título Principal de Sección</h2>
+                <p class="section-description">
+                    Esta es una descripción de sección que puedes usar en cualquier página.
+                    Es responsive y se adapta automáticamente.
+                </p>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded">
+                <h5>Código HTML:</h5>
+                <pre><code>&lt;span class="section-badge"&gt;Etiqueta de Sección&lt;/span&gt;
+&lt;h2 class="section-title"&gt;Título Principal de Sección&lt;/h2&gt;
+&lt;p class="section-description"&gt;Descripción...&lt;/p&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Botones -->
+        <section class="mb-5">
+            <h2 class="mb-4">2. Botones</h2>
+            <div class="d-flex gap-3 flex-wrap">
+                <button class="btn btn-primary-custom">Botón Principal</button>
+                <button class="btn btn-primary-custom btn-lg">Botón Grande</button>
+                <button class="btn btn-outline-light" style="background: #2c3e50;">Botón Outline</button>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded">
+                <h5>Código HTML:</h5>
+                <pre><code>&lt;button class="btn btn-primary-custom"&gt;Botón Principal&lt;/button&gt;
+&lt;button class="btn btn-primary-custom btn-lg"&gt;Botón Grande&lt;/button&gt;
+&lt;button class="btn btn-outline-light"&gt;Botón Outline&lt;/button&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Tarjetas de Servicio -->
+        <section class="mb-5">
+            <h2 class="mb-4">3. Tarjetas de Servicio</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-stars"></i>
+                        </div>
+                        <h3 class="service-title">Título del Servicio</h3>
+                        <p class="service-description">
+                            Descripción breve del servicio que ofreces.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Característica 1</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Característica 2</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Característica 3</li>
+                        </ul>
+                        <a href="#" class="service-link">Más información <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-card featured">
+                        <div class="featured-badge">Destacado</div>
+                        <div class="service-icon">
+                            <i class="bi bi-heart-pulse"></i>
+                        </div>
+                        <h3 class="service-title">Servicio Destacado</h3>
+                        <p class="service-description">
+                            Este servicio tiene un estilo especial para destacarlo.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Característica 1</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Característica 2</li>
+                        </ul>
+                        <a href="#" class="service-link">Más información <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded">
+                <h5>Código HTML:</h5>
+                <pre><code>&lt;div class="service-card"&gt;
+    &lt;div class="service-icon"&gt;
+        &lt;i class="bi bi-stars"&gt;&lt;/i&gt;
+    &lt;/div&gt;
+    &lt;h3 class="service-title"&gt;Título&lt;/h3&gt;
+    &lt;p class="service-description"&gt;Descripción&lt;/p&gt;
+    &lt;ul class="service-features"&gt;
+        &lt;li&gt;&lt;i class="bi bi-check-circle-fill"&gt;&lt;/i&gt; Característica&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;!-- Para destacar, agregar clase "featured" --&gt;
+&lt;div class="service-card featured"&gt;
+    &lt;div class="featured-badge"&gt;Destacado&lt;/div&gt;
+    ...
+&lt;/div&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Tarjetas de Información -->
+        <section class="mb-5">
+            <h2 class="mb-4">4. Tarjetas de Información de Contacto</h2>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Av. Principal 123<br>Ciudad, País</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="bi bi-telephone-fill"></i>
+                        </div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 234 567 890</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded">
+                <h5>Código HTML:</h5>
+                <pre><code>&lt;div class="contact-info-card"&gt;
+    &lt;div class="contact-info-icon"&gt;
+        &lt;i class="bi bi-geo-alt-fill"&gt;&lt;/i&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+        &lt;h4&gt;Título&lt;/h4&gt;
+        &lt;p&gt;Información&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Tarjetas de Testimonio -->
+        <section class="mb-5">
+            <h2 class="mb-4">5. Tarjetas de Testimonio</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Este es un testimonio de ejemplo. Puedes escribir aquí la opinión
+                            de tus clientes sobre tus servicios."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="images/client-1.jpg" alt="Cliente">
+                            <div>
+                                <h5>Nombre del Cliente</h5>
+                                <p>Servicio Recibido</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded">
+                <h5>Código HTML:</h5>
+                <pre><code>&lt;div class="testimonial-card"&gt;
+    &lt;div class="testimonial-rating"&gt;
+        &lt;i class="bi bi-star-fill"&gt;&lt;/i&gt;
+        &lt;i class="bi bi-star-fill"&gt;&lt;/i&gt;
+        &lt;i class="bi bi-star-fill"&gt;&lt;/i&gt;
+        &lt;i class="bi bi-star-fill"&gt;&lt;/i&gt;
+        &lt;i class="bi bi-star-fill"&gt;&lt;/i&gt;
+    &lt;/div&gt;
+    &lt;p class="testimonial-text"&gt;Testimonio...&lt;/p&gt;
+    &lt;div class="testimonial-author"&gt;
+        &lt;img src="imagen.jpg" alt="Cliente"&gt;
+        &lt;div&gt;
+            &lt;h5&gt;Nombre&lt;/h5&gt;
+            &lt;p&gt;Servicio&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Formularios -->
+        <section class="mb-5">
+            <h2 class="mb-4">6. Formularios con Estilo</h2>
+            <div class="contact-form-wrapper">
+                <form>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="ejemplo1" placeholder="Nombre">
+                                <label for="ejemplo1">Nombre Completo</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-floating">
+                                <input type="email" class="form-control" id="ejemplo2" placeholder="Email">
+                                <label for="ejemplo2">Email</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <select class="form-select" id="ejemplo3">
+                                    <option value="">Seleccionar...</option>
+                                    <option value="1">Opción 1</option>
+                                    <option value="2">Opción 2</option>
+                                </select>
+                                <label for="ejemplo3">Selecciona una opción</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <textarea class="form-control" id="ejemplo4" placeholder="Mensaje"
+                                    style="height: 100px"></textarea>
+                                <label for="ejemplo4">Mensaje</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary-custom">Enviar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded">
+                <h5>Código HTML:</h5>
+                <pre><code>&lt;div class="contact-form-wrapper"&gt;
+    &lt;form&gt;
+        &lt;div class="form-floating"&gt;
+            &lt;input type="text" class="form-control" id="id" placeholder="Placeholder"&gt;
+            &lt;label for="id"&gt;Label&lt;/label&gt;
+        &lt;/div&gt;
+    &lt;/form&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Iconos Disponibles -->
+        <section class="mb-5">
+            <h2 class="mb-4">7. Iconos de Bootstrap Icons</h2>
+            <p>Puedes usar cualquier icono de <a href="https://icons.getbootstrap.com/" target="_blank">Bootstrap
+                    Icons</a></p>
+            <div class="d-flex gap-4 flex-wrap">
+                <div class="text-center">
+                    <i class="bi bi-stars" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <p class="small mt-2">bi-stars</p>
+                </div>
+                <div class="text-center">
+                    <i class="bi bi-heart-pulse" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <p class="small mt-2">bi-heart-pulse</p>
+                </div>
+                <div class="text-center">
+                    <i class="bi bi-droplet-half" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <p class="small mt-2">bi-droplet-half</p>
+                </div>
+                <div class="text-center">
+                    <i class="bi bi-lightning-charge" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <p class="small mt-2">bi-lightning-charge</p>
+                </div>
+                <div class="text-center">
+                    <i class="bi bi-gem" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <p class="small mt-2">bi-gem</p>
+                </div>
+                <div class="text-center">
+                    <i class="bi bi-eye" style="font-size: 2rem; color: var(--primary-color);"></i>
+                    <p class="small mt-2">bi-eye</p>
+                </div>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded">
+                <h5>Código HTML:</h5>
+                <pre><code>&lt;i class="bi bi-stars"&gt;&lt;/i&gt;
+&lt;i class="bi bi-heart-pulse"&gt;&lt;/i&gt;
+&lt;i class="bi bi-droplet-half"&gt;&lt;/i&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Variables CSS -->
+        <section class="mb-5">
+            <h2 class="mb-4">8. Variables CSS Disponibles</h2>
+            <div class="p-3 bg-light rounded">
+                <h5>Colores:</h5>
+                <pre><code>var(--primary-color)      /* #d4af37 - Dorado principal */
+var(--primary-dark)       /* #b8941f - Dorado oscuro */
+var(--primary-light)      /* #e6c968 - Dorado claro */
+var(--secondary-color)    /* #2c3e50 - Azul oscuro */
+var(--text-primary)       /* #2c3e50 - Texto principal */
+var(--text-secondary)     /* #7f8c8d - Texto secundario */
+var(--text-light)         /* #ffffff - Texto claro */</code></pre>
+
+                <h5 class="mt-3">Gradientes:</h5>
+                <pre><code>var(--gradient-primary)   /* Gradiente dorado */
+var(--gradient-dark)      /* Gradiente oscuro */
+var(--gradient-overlay)   /* Gradiente para overlays */</code></pre>
+
+                <h5 class="mt-3">Sombras:</h5>
+                <pre><code>var(--shadow-sm)          /* Sombra pequeña */
+var(--shadow-md)          /* Sombra mediana */
+var(--shadow-lg)          /* Sombra grande */
+var(--shadow-xl)          /* Sombra extra grande */</code></pre>
+
+                <h5 class="mt-3">Tipografía:</h5>
+                <pre><code>var(--font-primary)       /* 'Inter', sans-serif */
+var(--font-heading)       /* 'Playfair Display', serif */</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección: Clases Utilitarias -->
+        <section class="mb-5">
+            <h2 class="mb-4">9. Clases Utilitarias Personalizadas</h2>
+            <div class="p-3 bg-light rounded">
+                <pre><code>.section-padding          /* Padding de sección (6rem arriba y abajo) */
+.bg-light                 /* Fondo claro personalizado */
+.text-gradient            /* Texto con gradiente dorado */
+.gradient-text            /* Texto con gradiente dorado (alias) */</code></pre>
+            </div>
+
+            <div class="mt-3">
+                <h3 class="text-gradient">Ejemplo de texto con gradiente</h3>
+            </div>
+        </section>
+
+        <!-- Instrucciones Finales -->
+        <section class="mb-5 p-4 bg-light rounded">
+            <h2 class="mb-4">💡 Cómo Usar Estos Componentes</h2>
+            <ol>
+                <li class="mb-2">
+                    <strong>Copia el código HTML</strong> del componente que necesites
+                </li>
+                <li class="mb-2">
+                    <strong>Pégalo en tu nueva página</strong> donde quieras que aparezca
+                </li>
+                <li class="mb-2">
+                    <strong>Asegúrate de incluir</strong> los archivos CSS y JS:
+                    <pre class="mt-2"><code>&lt;link rel="stylesheet" href="css/styles.css"&gt;
+&lt;script src="js/main.js"&gt;&lt;/script&gt;</code></pre>
+                </li>
+                <li class="mb-2">
+                    <strong>Personaliza el contenido</strong> según tus necesidades
+                </li>
+                <li>
+                    <strong>¡Listo!</strong> El componente funcionará automáticamente
+                </li>
+            </ol>
+        </section>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS - REUTILIZABLE -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
